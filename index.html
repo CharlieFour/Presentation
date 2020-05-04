@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SnapCook — HCI Final Report</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="deck" id="deck">
+
+  <!-- SLIDE 1: TITLE -->
+  <div class="slide s1 active" id="slide-0">
+    <div class="slide-inner" style="display:flex; min-height:600px;">
+      <div class="s1-left">
+        <div class="tagline" style="color:rgba(255,255,255,0.35); font-size:11px; letter-spacing:3px; text-transform:uppercase; margin-bottom:20px;">HCI Final Report · Spring 2026</div>
+        <div class="logo-big">Snap<span class="logo-dot">Cook</span></div>
+        <div style="font-family:'Playfair Display',serif; font-size:18px; color:rgba(255,255,255,0.5); margin-bottom:40px; font-style:italic;">AI-Powered Ingredient-to-Recipe Platform</div>
+        <div class="meta-item">Course <span>Human-Computer Interaction</span></div>
+        <div class="meta-item">Dept <span>Software Engineering</span></div>
+        <div class="meta-item">Team <span>Abdul Rafay · Muhammad Hamza · Haider Jahngir Mirza</span></div>
+        <div class="meta-item">Semester <span>Spring 2026</span></div>
+        <div style="margin-top:32px; display:flex; gap:10px;">
+          <span style="padding:6px 14px; background:var(--primary); border-radius:20px; font-size:12px; color:white; font-weight:600;">React 19</span>
+          <span style="padding:6px 14px; background:rgba(255,255,255,0.08); border-radius:20px; font-size:12px; color:rgba(255,255,255,0.6);">Node.js</span>
+          <span style="padding:6px 14px; background:rgba(255,255,255,0.08); border-radius:20px; font-size:12px; color:rgba(255,255,255,0.6);">MongoDB</span>
+          <span style="padding:6px 14px; background:rgba(255,255,255,0.08); border-radius:20px; font-size:12px; color:rgba(255,255,255,0.6);">Gemini AI</span>
+        </div>
+      </div>
+      <div class="s1-right">
+        <div class="phone-mock">
+          <div class="phone-screen">
+            <div class="phone-logo">SnapCook</div>
+            <div style="font-size:8px; color:rgba(255,255,255,0.4); letter-spacing:1px; text-transform:uppercase;">Snap. Cook. Enjoy.</div>
+            <div class="snap-btn">📸</div>
+            <div class="phone-label">What's in your fridge?</div>
+          </div>
+        </div>
+        <div style="margin-top:20px; font-size:12px; color:rgba(255,255,255,0.6); text-align:center; z-index:2; position:relative;">8 Screens Designed</div>
+        <div style="font-size:12px; color:rgba(255,255,255,0.6); text-align:center; z-index:2; position:relative;">340+ Curated Recipes</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 2: PROJECT OVERVIEW -->
+  <div class="slide s2" id="slide-1">
+    <div class="slide-inner">
+      <div class="s2-left">
+        <div class="section-eyebrow eyebrow-light">01 — Overview</div>
+        <div class="slide-title light">What is<br>SnapCook?</div>
+        <div class="body-text">Photograph your kitchen ingredients and get an AI-ranked list of recipes you can make right now — reducing food waste and decision fatigue.</div>
+        <div class="tag-row">
+          <span class="tag">📸 Snap Ingredients</span>
+          <span class="tag">🧠 Gemini AI</span>
+          <span class="tag">🥗 340+ Recipes</span>
+          <span class="tag">📅 Meal Planner</span>
+        </div>
+      </div>
+      <div class="s2-right">
+        <div class="section-eyebrow eyebrow-dark">Key Objectives</div>
+        <ul class="feature-list">
+          <li>
+            <div class="feat-icon">🤖</div>
+            <div><span class="feat-label">AI Ingredient Detection</span>Google Gemini 3.0 Flash multimodal vision</div>
+          </li>
+          <li>
+            <div class="feat-icon green">🍽️</div>
+            <div><span class="feat-label">Recipe Matching Engine</span>Scores 340+ recipes by ingredient match %</div>
+          </li>
+          <li>
+            <div class="feat-icon tan">⚙️</div>
+            <div><span class="feat-label">Full Personalisation</span>Dietary prefs, allergen filters, cuisine favourites</div>
+          </li>
+          <li>
+            <div class="feat-icon dark-btn">🚀</div>
+            <div><span class="feat-label">Production Deployment</span>React + Node.js + MongoDB Atlas on Vercel/Render</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 3: LO-FI PROTOTYPE -->
+  <div class="slide s3" id="slide-2">
+    <div class="slide-inner">
+      <div class="slide-header">
+        <div class="section-eyebrow eyebrow-dark">02 — Low-Fidelity Prototype</div>
+        <div class="slide-title dark" style="font-size:32px;">Wireframe Blueprint</div>
+      </div>
+      <div class="screens-grid">
+
+        <!-- Login -->
+        <div class="screen-card">
+          <div class="screen-header">Login Screen</div>
+          <div class="screen-body">
+            <div class="wire-bar short primary" style="margin: 6px auto; width:60%;"></div>
+            <div class="wire-input"></div>
+            <div class="wire-input"></div>
+            <div class="wire-bar btn"></div>
+            <div class="wire-bar" style="height:18px; border-radius:9px; border:1.5px solid #ccc; background:white; margin-top:4px;"></div>
+          </div>
+          <div class="wire-nav">
+            <div class="wire-nav-dot"></div><div class="wire-nav-dot active"></div><div class="wire-nav-dot"></div><div class="wire-nav-dot"></div>
+          </div>
+          <div class="screen-label">Auth / Login</div>
+        </div>
+
+        <!-- Onboarding -->
+        <div class="screen-card">
+          <div class="screen-header">Onboarding</div>
+          <div class="screen-body">
+            <div class="wire-bar short"></div>
+            <div class="wire-bar" style="height:22px; border-radius:5px; border:1.5px solid #ddd; background:white;"></div>
+            <div class="wire-bar" style="height:6px; width:50%;"></div>
+            <div class="wire-bar" style="height:22px; border-radius:5px; border:1.5px solid #ddd; background:white;"></div>
+          </div>
+          <div class="screen-label">Diet Preferences</div>
+        </div>
+
+        <!-- Home -->
+        <div class="screen-card">
+          <div class="screen-header">Home / Dashboard</div>
+          <div class="screen-body">
+            <div class="wire-bar primary" style="width:70%; height:14px;"></div>
+            <div class="wire-bar short" style="height:6px;"></div>
+            <div class="wire-circle" style="width:28px; height:28px; font-size:12px;">📸</div>
+            <div class="wire-bar" style="height:6px; width:80%;"></div>
+            <div class="wire-grid">
+              <div class="wire-cell"></div><div class="wire-cell"></div>
+            </div>
+          </div>
+          <div class="wire-nav">
+            <div class="wire-nav-dot active"></div><div class="wire-nav-dot"></div><div class="wire-nav-dot primary" style="background:var(--primary); opacity:0.7; width:24px; height:24px; border-radius:50%; margin-top:-6px;"></div><div class="wire-nav-dot"></div><div class="wire-nav-dot"></div>
+          </div>
+          <div class="screen-label">Dashboard</div>
+        </div>
+
+        <!-- Snap Screen -->
+        <div class="screen-card">
+          <div class="screen-header">Snap Screen</div>
+          <div class="screen-body">
+            <div class="wire-bar short"></div>
+            <div style="border:2px dashed #ccc; border-radius:8px; padding:10px; display:flex; flex-direction:column; align-items:center; gap:4px; margin:4px 0;">
+              <div class="wire-circle" style="width:28px; height:28px; font-size:12px;">📷</div>
+              <div class="wire-bar" style="width:50%; height:6px;"></div>
+              <div class="wire-bar" style="width:35%; height:6px;"></div>
+            </div>
+            <div class="wire-tabs">
+              <div class="wire-tab active"></div>
+              <div class="wire-tab"></div>
+            </div>
+          </div>
+          <div class="screen-label">Camera Input</div>
+        </div>
+
+        <!-- Profile -->
+        <div class="screen-card">
+          <div class="screen-header">User Profile</div>
+          <div class="screen-body">
+            <div class="wire-circle" style="width:30px; height:30px;"></div>
+            <div class="wire-bar short primary" style="margin: 0 auto;"></div>
+            <div class="wire-bar" style="height:18px; border-radius:6px; border:1px solid #ddd; background:white;"></div>
+            <div class="wire-bar" style="height:18px; border-radius:6px; border:1px solid #ddd; background:white;"></div>
+            <div class="wire-bar" style="height:18px; border-radius:6px; border:1px solid #ddd; background:white;"></div>
+          </div>
+          <div class="wire-nav">
+            <div class="wire-nav-dot"></div><div class="wire-nav-dot"></div><div class="wire-nav-dot primary" style="background:var(--primary); opacity:0.7; width:24px; height:24px; border-radius:50%; margin-top:-6px;"></div><div class="wire-nav-dot active"></div><div class="wire-nav-dot"></div>
+          </div>
+          <div class="screen-label">Profile Page</div>
+        </div>
+      </div>
+
+      <div style="margin-top:20px; display:flex; gap:12px; flex-wrap:wrap;">
+        <span style="padding:5px 12px; background:var(--primary); color:white; border-radius:20px; font-size:11px; font-weight:600;">📱 Mobile-First Layout</span>
+        <span style="padding:5px 12px; background:#e8f4ed; color:var(--accent); border-radius:20px; font-size:11px; font-weight:600;">🎯 Snap as Primary CTA</span>
+        <span style="padding:5px 12px; background:#fdf5e4; color:#b8811d; border-radius:20px; font-size:11px; font-weight:600;">✍️ Dual Input Modes</span>
+        <span style="padding:5px 12px; background:#fdecea; color:var(--primary); border-radius:20px; font-size:11px; font-weight:600;">🚀 Multi-Step Onboarding</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 4: SURVEY DATA -->
+  <div class="slide s4" id="slide-3">
+    <div class="slide-inner">
+      <div class="s4-sidebar">
+        <div>
+          <div class="section-eyebrow eyebrow-light" style="font-size:10px;">03 — Usability Survey</div>
+          <div style="font-family:'Playfair Display',serif; font-size:28px; font-weight:700; color:white; line-height:1.2; margin-top:8px;">Survey<br>Results</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="big-stat">
+          <div class="big-num">22</div>
+          <div class="big-label">Participants</div>
+        </div>
+        <div class="big-stat">
+          <div class="big-num">8.5</div>
+          <div class="big-label">Avg. Overall / 10</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="demo-list">
+          <div style="font-size:10px; letter-spacing:2px; text-transform:uppercase; color:rgba(255,255,255,0.3); margin-bottom:4px;">Demographics</div>
+          <div class="demo-item"><span>Age 18–24</span><span class="demo-pct">90.9%</span></div>
+          <div class="demo-item"><span>Mobile Users</span><span class="demo-pct">95.5%</span></div>
+          <div class="demo-item"><span>First-Time</span><span class="demo-pct">86.4%</span></div>
+          <div class="demo-item"><span>Chrome</span><span class="demo-pct">68.2%</span></div>
+        </div>
+      </div>
+      <div class="s4-main">
+        <div class="section-eyebrow eyebrow-dark">Likert-Scale Ratings (1–5)</div>
+        <div class="ratings-grid">
+          <div class="rating-row">
+            <div class="rating-label"><span>Ease of Learning</span><span class="rating-score">4.55</span></div>
+            <div class="rating-bar-bg"><div class="rating-bar-fill green" style="width:91%;"></div></div>
+          </div>
+          <div class="rating-row">
+            <div class="rating-label"><span>Overall Satisfaction</span><span class="rating-score">4.50</span></div>
+            <div class="rating-bar-bg"><div class="rating-bar-fill green" style="width:90%;"></div></div>
+          </div>
+          <div class="rating-row">
+            <div class="rating-label"><span>Visual Appeal</span><span class="rating-score">4.45</span></div>
+            <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:89%;"></div></div>
+          </div>
+          <div class="rating-row">
+            <div class="rating-label"><span>Layout Organisation</span><span class="rating-score">4.45</span></div>
+            <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:89%;"></div></div>
+          </div>
+          <div class="rating-row">
+            <div class="rating-label"><span>Comfortable Use</span><span class="rating-score">4.41</span></div>
+            <div class="rating-bar-bg"><div class="rating-bar-fill tan" style="width:88.2%;"></div></div>
+          </div>
+          <div class="rating-row">
+            <div class="rating-label"><span>Enough Info to Complete</span><span class="rating-score">4.41</span></div>
+            <div class="rating-bar-bg"><div class="rating-bar-fill tan" style="width:88.2%;"></div></div>
+          </div>
+          <div class="rating-row">
+            <div class="rating-label"><span>Navigation Smoothness</span><span class="rating-score">4.36</span></div>
+            <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:87.2%;"></div></div>
+          </div>
+          <div class="rating-row">
+            <div class="rating-label"><span>Meets Expectations</span><span class="rating-score">4.36</span></div>
+            <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:87.2%;"></div></div>
+          </div>
+          <div class="rating-row">
+            <div class="rating-label"><span>Mobile Performance</span><span class="rating-score">4.14</span></div>
+            <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:82.8%; background:#e8b4a0;"></div></div>
+          </div>
+          <div class="rating-row">
+            <div class="rating-label"><span>Findability</span><span class="rating-score">4.14</span></div>
+            <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:82.8%; background:#e8b4a0;"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 5: FINDINGS -->
+  <div class="slide s5" id="slide-4">
+    <div class="slide-inner">
+      <div class="slide-header">
+        <div class="section-eyebrow eyebrow-dark">03 — Survey Findings</div>
+        <div class="slide-title dark" style="font-size:32px;">Strengths & Improvements</div>
+      </div>
+      <div class="two-col">
+        <div class="findings-card">
+          <div class="card-eyebrow green">✅ Strengths</div>
+          <ul class="findings-list">
+            <li><span class="check">✓</span><span>UI design, colour scheme and overall visual appeal praised across all 22 participants</span></li>
+            <li><span class="check">✓</span><span>Ease of learning scored highest at <strong>4.55/5</strong> — intuitive even for first-time users</span></li>
+            <li><span class="check">✓</span><span>AI Snap concept and nutrition / macro tracking were cited as most valuable features</span></li>
+            <li><span class="check">✓</span><span>90.9% of participants rated the app <strong>7 or above out of 10</strong></span></li>
+          </ul>
+        </div>
+        <div class="findings-card">
+          <div class="card-eyebrow red">⚠️ Issues Found</div>
+          <ul class="findings-list">
+            <li><span class="cross">!</span><span>Mobile responsiveness was the single most reported problem — unresponsive on phones</span></li>
+            <li><span class="cross">!</span><span>Navigation findability lowest at <strong>4.14/5</strong> — no prominent search, no FAQ/About section</span></li>
+            <li><span class="cross">!</span><span>AI snap showed no results (engine not yet integrated in lo-fi)</span></li>
+            <li><span class="cross">!</span><span>Error/help messages rated lowest in content clarity at <strong>4.18/5</strong></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="overall-rating">
+        <div>
+          <div class="or-num">8.50</div>
+          <div style="font-size:9px; color:rgba(255,255,255,0.35); letter-spacing:1px;">/10</div>
+        </div>
+        <div class="or-meta">
+          <div class="or-label">Overall Website Rating</div>
+          <div class="stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="opacity:0.5;">★</span>
+          </div>
+        </div>
+        <div class="rating-dist">
+          <div class="dist-bar"><div class="dist-col" style="height:6px;"></div><div class="dist-x">1</div></div>
+          <div class="dist-bar"><div class="dist-col" style="height:6px;"></div><div class="dist-x">7</div></div>
+          <div class="dist-bar"><div class="dist-col highlight" style="height:36px;"></div><div class="dist-x">8</div></div>
+          <div class="dist-bar"><div class="dist-col highlight" style="height:36px;"></div><div class="dist-x">9</div></div>
+          <div class="dist-bar"><div class="dist-col" style="height:30px; background:var(--accent2);"></div><div class="dist-x">10</div></div>
+        </div>
+        <div style="font-size:11px; color:rgba(255,255,255,0.45); max-width:160px; line-height:1.5;">
+          Most useful: <span style="color:var(--accent2);">UI Design, Nutrition Info, AI Snap</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 6: CHANGES -->
+  <div class="slide s6" id="slide-5">
+    <div class="slide-inner">
+      <div class="s6-left">
+        <div class="section-eyebrow eyebrow-light" style="font-size:10px;">04 — Design Iteration</div>
+        <div style="font-family:'Playfair Display',serif; font-size:32px; font-weight:700; color:white; line-height:1.2; margin:12px 0 20px; position:relative; z-index:2;">Changes<br>Implemented</div>
+        <div style="font-size:13px; color:rgba(255,255,255,0.6); line-height:1.6; position:relative; z-index:2;">All feedback was triaged by frequency, severity, and feasibility.</div>
+        <div style="margin-top:24px; position:relative; z-index:2; display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; gap:8px; align-items:center;">
+            <div style="width:10px; height:10px; border-radius:50%; background:var(--primary); border:2px solid rgba(255,255,255,0.4);"></div>
+            <span style="font-size:11px; color:rgba(255,255,255,0.6);">Critical — immediate fix</span>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <div style="width:10px; height:10px; border-radius:50%; background:var(--accent); border:2px solid rgba(255,255,255,0.4);"></div>
+            <span style="font-size:11px; color:rgba(255,255,255,0.6);">High — in current scope</span>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <div style="width:10px; height:10px; border-radius:50%; background:var(--accent2); border:2px solid rgba(255,255,255,0.4);"></div>
+            <span style="font-size:11px; color:rgba(255,255,255,0.6);">Medium — polish</span>
+          </div>
+        </div>
+      </div>
+      <div class="s6-main">
+        <div class="section-eyebrow eyebrow-dark" style="margin-bottom:0;">Key Changes Made</div>
+        <div class="changes-grid">
+          <div class="change-card">
+            <div class="change-icon r">📱</div>
+            <div>
+              <div class="change-title">Mobile Responsiveness</div>
+              <div class="change-desc">Strict mobile-first CSS, fluid grid breakpoints, lazy image loading</div>
+              <span class="priority-badge p-critical">CRITICAL</span>
+            </div>
+          </div>
+          <div class="change-card">
+            <div class="change-icon g">🤖</div>
+            <div>
+              <div class="change-title">Live Gemini AI Snap</div>
+              <div class="change-desc">Full AI integration with loading skeleton and match percentages</div>
+              <span class="priority-badge p-critical">CRITICAL</span>
+            </div>
+          </div>
+          <div class="change-card">
+            <div class="change-icon g">🔍</div>
+            <div>
+              <div class="change-title">Navigation & Search</div>
+              <div class="change-desc">Prominent search bar, debounced global search, FAQ/Support page</div>
+              <span class="priority-badge p-high">HIGH</span>
+            </div>
+          </div>
+          <div class="change-card">
+            <div class="change-icon g">🥗</div>
+            <div>
+              <div class="change-title">Nutrition Badges</div>
+              <div class="change-desc">Full kcal / protein / carbs / fat on all recipe cards and detail pages</div>
+              <span class="priority-badge p-high">HIGH</span>
+            </div>
+          </div>
+          <div class="change-card">
+            <div class="change-icon y">⚡</div>
+            <div>
+              <div class="change-title">Performance</div>
+              <div class="change-desc">In-memory cache (1h TTL), Sharp image compression, optimistic UI</div>
+              <span class="priority-badge p-high">HIGH</span>
+            </div>
+          </div>
+          <div class="change-card">
+            <div class="change-icon y">🎨</div>
+            <div>
+              <div class="change-title">Icons & Typography</div>
+              <div class="change-desc">Lucide SVG icons, DM Sans body font, Playfair for hero headings</div>
+              <span class="priority-badge p-medium">MEDIUM</span>
+            </div>
+          </div>
+          <div class="change-card">
+            <div class="change-icon r">🗓️</div>
+            <div>
+              <div class="change-title">Meal Planner Redesign</div>
+              <div class="change-desc">Day-tab layout, filled slot cards with thumbnails, empty-state prompts</div>
+              <span class="priority-badge p-high">HIGH</span>
+            </div>
+          </div>
+          <div class="change-card">
+            <div class="change-icon r">🐛</div>
+            <div>
+              <div class="change-title">Name Change Bug Fix</div>
+              <div class="change-desc">Fixed profile editing API endpoint — display name update confirmed</div>
+              <span class="priority-badge p-critical">CRITICAL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 7: HI-FI SCREENS -->
+  <div class="slide s7" id="slide-6">
+    <div class="slide-inner" style="padding:50px;">
+      <div style="margin-bottom:28px;">
+        <div style="font-size:11px; letter-spacing:3px; text-transform:uppercase; color:rgba(255,255,255,0.4); margin-bottom:8px;">05 — High-Fidelity Prototype</div>
+        <div style="font-family:'Playfair Display',serif; font-size:32px; font-weight:700; color:white; line-height:1.2;">Production Interface</div>
+      </div>
+      <div class="hifi-grid">
+
+        <!-- Login -->
+        <div class="hifi-card">
+          <div class="hifi-mockup">
+            <div class="hifi-screen">
+              <div class="hifi-login">
+                <div style="font-size:18px; margin-bottom:2px;">🍳</div>
+                <div class="hifi-login-logo">SnapCook</div>
+                <div class="hifi-login-sub">Snap. Cook. Enjoy.</div>
+                <div style="font-size:11px; font-weight:700; color:var(--dark); margin:6px 0 4px;">Welcome back</div>
+                <div class="hifi-input-mock"></div>
+                <div class="hifi-input-mock" style="margin-top:4px;"></div>
+                <div class="hifi-btn-mock"></div>
+                <div style="font-size:7px; color:var(--muted); margin-top:6px;">or continue with</div>
+                <div class="hifi-oauth">
+                  <div class="hifi-oauth-btn">G Google</div>
+                  <div class="hifi-oauth-btn">🍎 Apple</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hifi-label">Login Screen</div>
+        </div>
+
+        <!-- Home Dashboard -->
+        <div class="hifi-card">
+          <div class="hifi-mockup">
+            <div class="hifi-screen">
+              <div class="hifi-topbar">
+                <div class="hifi-logo-sm">SnapCook</div>
+                <div class="hifi-icons">
+                  <div class="hifi-ic"></div><div class="hifi-ic"></div><div class="hifi-ic"></div>
+                </div>
+              </div>
+              <div class="hifi-hero">
+                <div class="hifi-hero-text">Rafay Ahmed</div>
+                <div class="hifi-hero-sub">@rafaycooks · Edit Profile</div>
+                <div style="display:flex; gap:8px; margin-bottom:8px;">
+                  <div style="text-align:center; flex:1;"><div style="font-size:11px; font-weight:700; color:white;">12</div><div style="font-size:7px; color:rgba(255,255,255,0.6);">Tried</div></div>
+                  <div style="text-align:center; flex:1;"><div style="font-size:11px; font-weight:700; color:white;">7</div><div style="font-size:7px; color:rgba(255,255,255,0.6);">Saved</div></div>
+                  <div style="text-align:center; flex:1;"><div style="font-size:11px; font-weight:700; color:white;">5🔥</div><div style="font-size:7px; color:rgba(255,255,255,0.6);">Streak</div></div>
+                </div>
+              </div>
+              <div class="hifi-section">
+                <div class="hifi-section-title">Recent Activity</div>
+                <div style="font-size:7px; color:var(--primary); font-weight:600; margin-bottom:2px;">Cooked Chicken Biryani</div>
+                <div style="font-size:6px; color:var(--muted);">Today ★★★★★</div>
+                <div style="font-size:7px; color:var(--accent); font-weight:600; margin-top:3px;">Saved Miso Glazed Salmon</div>
+                <div style="font-size:6px; color:var(--muted);">Yesterday</div>
+              </div>
+              <div class="hifi-nav-bar">
+                <div class="hifi-nav-item"><div class="hifi-nav-icon"></div><div class="hifi-nav-label">Home</div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon"></div><div class="hifi-nav-label">Explore</div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon snap"></div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon"></div><div class="hifi-nav-label">Plan</div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon"></div><div class="hifi-nav-label">Profile</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="hifi-label">Dashboard</div>
+        </div>
+
+        <!-- Recipe List -->
+        <div class="hifi-card">
+          <div class="hifi-mockup">
+            <div class="hifi-screen">
+              <div class="hifi-topbar">
+                <div class="hifi-logo-sm">SnapCook</div>
+                <div class="hifi-icons"><div class="hifi-ic"></div><div class="hifi-ic"></div></div>
+              </div>
+              <div style="padding:6px 8px;">
+                <div style="height:14px; border-radius:7px; background:#f0ebe4; border:1px solid #ddd; margin-bottom:6px; display:flex; align-items:center; padding:0 6px;"><span style="font-size:7px; color:#ccc;">Search cuisines &amp; recipes...</span></div>
+                <div style="display:flex; gap:4px; margin-bottom:6px;">
+                  <div style="padding:2px 7px; background:var(--primary); border-radius:8px; font-size:6px; color:white; font-weight:700;">🥦 Vegetarian</div>
+                  <div style="padding:2px 7px; background:#e8e0d8; border-radius:8px; font-size:6px; color:var(--muted);">🥬 Vegan</div>
+                  <div style="padding:2px 7px; background:#e8e0d8; border-radius:8px; font-size:6px; color:var(--muted);">⚡ Under</div>
+                </div>
+                <div style="font-size:9px; font-weight:700; color:var(--dark); margin-bottom:5px;">🥦 Vegetarian Recipes</div>
+                <div class="hifi-recipe-row">
+                  <div>
+                    <div class="hifi-recipe-thumb food-bg-3" style="height:36px; border-radius:6px;"></div>
+                    <div class="hifi-recipe-title">Halwa Puri</div>
+                    <div class="hifi-stars-sm">★★★★★ 4.9</div>
+                  </div>
+                  <div>
+                    <div class="hifi-recipe-thumb food-bg-2" style="height:36px; border-radius:6px;"></div>
+                    <div class="hifi-recipe-title">Samosa Chaat</div>
+                    <div class="hifi-stars-sm">★★★★★ 4.8</div>
+                  </div>
+                </div>
+              </div>
+              <div class="hifi-nav-bar">
+                <div class="hifi-nav-item"><div class="hifi-nav-icon"></div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon" style="background:var(--primary); opacity:0.8;"></div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon snap"></div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon"></div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="hifi-label">Recipe Listing</div>
+        </div>
+
+        <!-- Recipe Detail -->
+        <div class="hifi-card">
+          <div class="hifi-mockup">
+            <div class="hifi-screen hifi-detail">
+              <div class="hifi-detail-hero">
+                <div class="hifi-detail-title">Halwa Puri<br>with Chana</div>
+              </div>
+              <div class="hifi-nutrition">
+                <div class="hifi-nut"><div class="hifi-nut-val">680</div><div class="hifi-nut-lbl">KCAL</div></div>
+                <div class="hifi-nut"><div class="hifi-nut-val">18g</div><div class="hifi-nut-lbl">PROT</div></div>
+                <div class="hifi-nut"><div class="hifi-nut-val">88g</div><div class="hifi-nut-lbl">CARBS</div></div>
+                <div class="hifi-nut"><div class="hifi-nut-val">28g</div><div class="hifi-nut-lbl">FAT</div></div>
+              </div>
+              <div style="padding:4px 8px; display:flex; gap:5px;">
+                <div style="padding:3px 8px; background:var(--primary); border-radius:8px; font-size:7px; color:white; font-weight:600;">Save</div>
+                <div style="padding:3px 8px; background:#e8e0d8; border-radius:8px; font-size:7px; color:var(--muted);">Add to Plan</div>
+              </div>
+              <div class="hifi-steps">
+                <div class="hifi-step"><div class="hifi-step-num">1</div><div class="hifi-step-text">Heat ghee, roast semolina until golden</div></div>
+                <div class="hifi-step"><div class="hifi-step-num">2</div><div class="hifi-step-text">Add water + sugar, stir until thick</div></div>
+              </div>
+              <div style="padding:6px 8px; background:#f8f4f0; display:flex; justify-content:space-between; align-items:center; margin:0 8px 8px; border-radius:8px;">
+                <div style="font-size:8px; font-weight:700; color:var(--dark);">⏱ 15:00</div>
+                <div style="padding:3px 8px; background:var(--primary); border-radius:6px; font-size:7px; color:white;">Start</div>
+              </div>
+            </div>
+          </div>
+          <div class="hifi-label">Recipe Detail</div>
+        </div>
+
+        <!-- Meal Planner -->
+        <div class="hifi-card">
+          <div class="hifi-mockup">
+            <div class="hifi-screen">
+              <div class="hifi-topbar">
+                <div style="font-size:9px; font-weight:700; color:var(--dark);">Meal Planner</div>
+                <div style="padding:2px 6px; background:var(--primary); border-radius:6px; font-size:6px; color:white; font-weight:700;">Auto-Generate</div>
+              </div>
+              <div class="hifi-planner">
+                <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
+                  <div style="font-size:7px; color:var(--muted);">15 Meals · 482 avg kcal</div>
+                </div>
+                <div class="hifi-day-tabs">
+                  <div class="hifi-day active">Mon</div>
+                  <div class="hifi-day">Tue</div>
+                  <div class="hifi-day">Wed</div>
+                  <div class="hifi-day">Thu</div>
+                </div>
+                <div style="font-size:7px; font-weight:700; color:var(--dark); margin-bottom:4px;">🌅 BREAKFAST</div>
+                <div class="hifi-meal-slot">
+                  <div class="hifi-meal-thumb food-bg-1"></div>
+                  <div class="hifi-meal-info">
+                    <div class="hifi-meal-name">Butter Chicken</div>
+                    <div class="hifi-meal-meta">45m · 510 kcal · ★4.9</div>
+                  </div>
+                </div>
+                <div style="font-size:7px; font-weight:700; color:var(--dark); margin-bottom:4px;">☀️ LUNCH</div>
+                <div class="hifi-meal-empty">+ Add Lunch</div>
+                <div style="font-size:7px; font-weight:700; color:var(--dark); margin-bottom:4px;">🌙 DINNER</div>
+                <div class="hifi-meal-slot">
+                  <div class="hifi-meal-thumb food-bg-2"></div>
+                  <div class="hifi-meal-info">
+                    <div class="hifi-meal-name">Tuscan Pasta</div>
+                    <div class="hifi-meal-meta">35m · 520 kcal · ★4.8</div>
+                  </div>
+                </div>
+              </div>
+              <div class="hifi-nav-bar">
+                <div class="hifi-nav-item"><div class="hifi-nav-icon"></div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon"></div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon snap"></div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon" style="background:var(--primary); opacity:0.8;"></div></div>
+                <div class="hifi-nav-item"><div class="hifi-nav-icon"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="hifi-label">Meal Planner</div>
+        </div>
+      </div>
+
+      <div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+        <span style="padding:5px 12px; background:rgba(255,255,255,0.08); color:rgba(255,255,255,0.6); border-radius:20px; font-size:11px;">🌙 Dark / Light Mode</span>
+        <span style="padding:5px 12px; background:rgba(255,255,255,0.08); color:rgba(255,255,255,0.6); border-radius:20px; font-size:11px;">📱 375px → 1440px Responsive</span>
+        <span style="padding:5px 12px; background:rgba(200,75,49,0.3); color:#e89080; border-radius:20px; font-size:11px;">🤖 Live Gemini AI Snap</span>
+        <span style="padding:5px 12px; background:rgba(74,124,89,0.3); color:#90c4a0; border-radius:20px; font-size:11px;">⚡ In-Memory Caching</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 8: DESIGN SYSTEM + ARCHITECTURE -->
+  <div class="slide s8" id="slide-7">
+    <div class="slide-inner">
+      <div class="slide-header">
+        <div class="section-eyebrow eyebrow-dark">06 — Design System & Architecture</div>
+        <div class="slide-title dark" style="font-size:32px;">Built to Last</div>
+      </div>
+      <div class="ds-grid">
+        <div class="ds-card">
+          <div class="ds-card-title">Colour Palette</div>
+          <div class="color-swatches">
+            <div class="swatch">
+              <div class="swatch-color" style="background:#C84B31;"></div>
+              <div class="swatch-name">Primary</div>
+              <div class="swatch-hex">#C84B31</div>
+            </div>
+            <div class="swatch">
+              <div class="swatch-color" style="background:#4A7C59;"></div>
+              <div class="swatch-name">Accent</div>
+              <div class="swatch-hex">#4A7C59</div>
+            </div>
+            <div class="swatch">
+              <div class="swatch-color" style="background:#D4956A;"></div>
+              <div class="swatch-name">Warm Tan</div>
+              <div class="swatch-hex">#D4956A</div>
+            </div>
+            <div class="swatch">
+              <div class="swatch-color" style="background:#FAF7F2; border:1.5px solid #ede8e0;"></div>
+              <div class="swatch-name">Cream BG</div>
+              <div class="swatch-hex">#FAF7F2</div>
+            </div>
+            <div class="swatch">
+              <div class="swatch-color" style="background:#1C1208;"></div>
+              <div class="swatch-name">Dark Brown</div>
+              <div class="swatch-hex">#1C1208</div>
+            </div>
+          </div>
+        </div>
+        <div class="ds-card">
+          <div class="ds-card-title">Typography</div>
+          <div class="font-sample">
+            <div class="font-display">Playfair Display</div>
+            <div class="font-tag">Hero headings · Page titles</div>
+          </div>
+          <div class="font-sample">
+            <div class="font-body-sample">DM Sans — Clean & Professional</div>
+            <div class="font-tag">Body text · UI labels · Buttons</div>
+          </div>
+        </div>
+        <div class="ds-card" style="grid-column: span 2;">
+          <div class="ds-card-title">Tech Stack & Architecture</div>
+          <table class="arch-table">
+            <tr>
+              <th>Layer</th><th>Technology</th><th>Hosting</th>
+            </tr>
+            <tr><td>Frontend</td><td>React 19 + Vite + React Router v7</td><td>Vercel (Edge CDN)</td></tr>
+            <tr><td>Backend</td><td>Node.js 20 + Express 4 + Mongoose 8</td><td>Render (Container)</td></tr>
+            <tr><td>Database</td><td>MongoDB Atlas M0</td><td>AWS us-east-1</td></tr>
+            <tr><td>AI Engine</td><td>Google Gemini 3.0 Flash Preview</td><td>Google Cloud API</td></tr>
+            <tr><td>Auth</td><td>JWT (HS256, 30d) + Google OAuth 2.0</td><td>Stateless</td></tr>
+            <tr><td>Security</td><td>Helmet.js + bcrypt + CORS + Rate Limiting</td><td>Production-configured</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 9: CONCLUSION -->
+  <div class="slide s9" id="slide-8">
+    <div class="slide-inner">
+      <div class="s9-left">
+        <div class="section-eyebrow eyebrow-light" style="font-size:10px; position:relative; z-index:2;">07 — Conclusion</div>
+        <div style="font-family:'Playfair Display',serif; font-size:34px; font-weight:700; color:white; line-height:1.2; margin:12px 0; position:relative; z-index:2;">What We<br>Learned</div>
+        <ul class="learning-list">
+          <li><div class="l-icon">💡</div><span>Real user feedback is irreplaceable — mobile responsiveness was missed internally but flagged by every tester</span></li>
+          <li><div class="l-icon">🎯</div><span>Performance is a feature — caching and lazy loading directly improved perceived quality</span></li>
+          <li><div class="l-icon">✅</div><span>Core concept validated — 8.50/10 average and 90.9% rating 7+ confirms strong market fit</span></li>
+          <li><div class="l-icon">🔄</div><span>Iterative development reduces risk — lo-fi testing prevented wasted effort on flawed patterns</span></li>
+        </ul>
+      </div>
+      <div class="s9-right">
+        <div class="section-eyebrow" style="color:rgba(255,255,255,0.5); font-size:10px; letter-spacing:2.5px; text-transform:uppercase; margin-bottom:8px;">Future Roadmap</div>
+        <div style="font-family:'Playfair Display',serif; font-size:28px; font-weight:700; color:white; line-height:1.2; margin-bottom:16px;">What's<br>Next?</div>
+        <ul class="roadmap-list">
+          <li>Video tutorial guides per recipe</li>
+          <li>Voice-guided hands-free cook mode</li>
+          <li>Real-time AI live ingredient detection</li>
+          <li>Push notifications & meal plan reminders</li>
+          <li>Auto-generated shopping list from planner</li>
+          <li>Smartwatch integration for timers & nutrition</li>
+          <li>500+ recipes across Thai, Japanese, Mediterranean</li>
+        </ul>
+        <div style="margin-top:24px; padding:14px 18px; background:rgba(255,255,255,0.12); border-radius:12px; border:1px solid rgba(255,255,255,0.2);">
+          <div style="font-size:11px; color:rgba(255,255,255,0.6); margin-bottom:4px;">Current Status</div>
+          <div style="font-size:14px; color:white; font-weight:600;">🚀 Live in Production on Vercel + Render</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- end deck -->
+
+<!-- NAV -->
+<div class="nav">
+  <button id="prevBtn" onclick="changeSlide(-1)" disabled>‹</button>
+  <div class="dot-nav" id="dotNav"></div>
+  <span class="slide-counter" id="counter">1 / 9</span>
+  <button id="nextBtn" onclick="changeSlide(1)">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
